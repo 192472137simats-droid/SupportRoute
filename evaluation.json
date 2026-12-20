@@ -1,0 +1,104 @@
+{
+  "train_count": 180,
+  "holdout_count": 60,
+  "accuracy": 0.8333333333333334,
+  "macro_f1": 0.832010582010582,
+  "majority_baseline": 0.16666666666666666,
+  "accepted": 35,
+  "accepted_accuracy": 1.0,
+  "review_count": 25,
+  "confusion": [
+    [
+      9,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      9,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      7,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      7,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      9
+    ]
+  ],
+  "by_class": [
+    {
+      "label": "Account access",
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1": 0.8571428571428572,
+      "support": 10
+    },
+    {
+      "label": "Billing",
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "support": 10
+    },
+    {
+      "label": "Delivery",
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1": 0.7777777777777777,
+      "support": 10
+    },
+    {
+      "label": "Product inquiry",
+      "precision": 0.7,
+      "recall": 0.7,
+      "f1": 0.7,
+      "support": 10
+    },
+    {
+      "label": "Returns",
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "support": 10
+    },
+    {
+      "label": "Technical issue",
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1": 0.8571428571428572,
+      "support": 10
+    }
+  ]
+}
